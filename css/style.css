@@ -162,7 +162,7 @@ section h2 {
 
 .card h3 {
     margin-bottom: 15px;
-    font-size: 24px;
+    font-size: 22px;
 }
 
 .card p {
@@ -410,7 +410,7 @@ section h2 {
     }
 
     section {
-        padding: 80px 6%;
+        padding: 45px 6%;
     }
 
 }
@@ -598,11 +598,11 @@ section h2 {
     }
 
     section {
-        padding: 70px 20px;
+        padding: 32px 20px;
     }
 
     section h2 {
-        font-size: 28px;
+        font-size: 27px;
     }
 
     .hero-buttons {
@@ -612,10 +612,39 @@ section h2 {
 
     .footer {
         text-align: center;
+        margin-top: 10px;
     }
 
     .social-icons {
         justify-content: center;
+    }
+
+    .process {
+        padding: 55px 10%;
+    }
+}
+
+@media (max-width:380px) {
+    .process-box h3 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width:320px) {
+    .hero h1 {
+        font-size: 21px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    .process-box h3 {
+        font-size: 17px;
+    }
+
+    .footer-bottom p {
+        font-size: 13px;
     }
 }
 

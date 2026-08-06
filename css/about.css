@@ -189,7 +189,7 @@
 }
 
 .about-why {
-    padding: 100px 10%;
+    padding: 50px 10%;
 }
 
 .why-grid {
@@ -345,9 +345,30 @@
     .about-intro-content h2 {
         font-size: 24px;
     }
+
+    .about-intro {
+        padding: 38px 20px;
+    }
+
+    .about-why {
+        padding: 48px 20px;
+    }
+
+    .about-cta h2 {
+        font-size: 28px;
+    }
 }
+
 @media (max-width: 330px) {
     .about-intro-content h2 {
         font-size: 21px;
+    }
+
+    .about-hero h1 {
+        font-size: 26px;
+    }
+
+    section h2 {
+        font-size: 20px !important;
     }
 }

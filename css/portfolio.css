@@ -180,13 +180,13 @@
     }
 
     .portfolio-section {
-        padding: 80px 20px;
+        padding: 38px 20px;
     }
 
     .portfolio-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-    
+
     .portfolio-cta {
         padding: 80px 20px;
     }
@@ -206,7 +206,7 @@
     }
 
     .portfolio-hero h1 {
-        font-size: 30px
+        font-size: 27px
     }
 
     .portfolio-badge {
@@ -224,5 +224,9 @@
 
     .footer {
         margin-top: 10px;
+    }
+
+    .portfolio-cta {
+        padding: 54px 20px;
     }
 }
